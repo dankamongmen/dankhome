@@ -5,6 +5,11 @@ COMSAT=no
 MAILDIR=$HOME/Mail
 PATH=/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/bin:/sbin
 
+# only run on home workstation
+:0
+* $^HOST ?? ^schwarzgerat\.orthanc$
+$DEFAULT
+
 :0fw
 | /usr/bin/spamc -4
 
