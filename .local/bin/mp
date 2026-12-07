@@ -28,6 +28,10 @@ if [ -z "$MPBIN" ] ; then
 		# weird effects when volume is 0.
 		#MUTEOPTS="--ao=null"
 	fi
+else
+	if [ "$MPBIN" = "mplayer" ] ; then
+		VOLFLAG="-volume "
+	fi
 fi
 echo "Player binary: $MPBIN"
 
